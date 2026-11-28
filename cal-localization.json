@@ -1,8 +1,36 @@
 {
-  "meta": {
-    "version": 1,
-    "defaultLanguage": "en",
-    "supportedLanguages": ["en", "bn"]
+  "metadata": {
+    "id": "localization",
+    "name": "Localization Data",
+    "description": "A multilingual localization dataset containing digits, days, and months in English and Bengali.",
+    "version": "1.0.0",
+    "status": "active",
+    "supported_languages": ["en", "bn"],
+    "total_languages": 2,
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "data_format": "JSON",
+    "encoding": "UTF-8",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "identifier": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "maintainer": "Noor Mohammad Siam",
+    "website": "https://noormohammadsiam.com"
+  },
+  "schema": {
+    "locales": "Localization data grouped by language code.",
+    "name": "Native language name.",
+    "digits": "Localized numerical digits from 0 to 9.",
+    "days": {
+      "full": "Full weekday names.",
+      "short": "Short weekday names."
+    },
+    "months": {
+      "full": "Full month names.",
+      "short": "Short month names."
+    }
   },
   "locales": {
     "en": {

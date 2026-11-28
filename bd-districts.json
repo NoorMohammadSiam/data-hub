@@ -1,4 +1,40 @@
 {
+  "metadata": {
+    "id": "bd-districts",
+    "name": "Bangladesh Districts",
+    "description": "A structured dataset of all districts of Bangladesh with English names, Bengali names, division references, and geographical coordinates.",
+    "version": "1.0.0",
+    "status": "active",
+    "country": "Bangladesh",
+    "country_code": "BD",
+    "language": "en",
+    "supported_languages": "en,bn",
+    "total_records": "64",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "data_format": "JSON",
+    "encoding": "UTF-8",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "identifier": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "name": "Multiple Public Sources",
+      "url": null,
+      "attribution": "Compiled and maintained by Noor Mohammad Siam"
+    },
+    "maintainer": "Noor Mohammad Siam",
+    "website": "https://noormohammadsiam.com"
+  },
+  "schema": {
+    "id": "Unique district identifier",
+    "division_id": "Associated division identifier",
+    "name": "District name in English",
+    "bn_name": "District name in Bengali",
+    "lat": "Latitude coordinate",
+    "long": "Longitude coordinate"
+  },
   "districts": [
     {
       "id": "1",
