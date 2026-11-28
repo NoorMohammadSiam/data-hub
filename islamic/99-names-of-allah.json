@@ -1,0 +1,1637 @@
+{
+  "metadata": {
+    "id": "99-names-of-allah",
+    "name": {
+      "en": "99 Names of Allah",
+      "bn": "আল্লাহর ৯৯টি সুন্দর নাম"
+    },
+    "arabic_name": "أَسْمَاءُ اللَّهِ الْحُسْنَى",
+    "description": {
+      "en": "A structured multilingual dataset of the 99 beautiful names of Allah, including Arabic names, transliterations, translations, and meanings.",
+      "bn": "আল্লাহর ৯৯টি সুন্দর নামের একটি বহুভাষিক ডেটাসেট, যেখানে আরবি নাম, উচ্চারণ, অনুবাদ এবং অর্থ অন্তর্ভুক্ত রয়েছে।"
+    },
+    "version": "1.0.0",
+    "status": "active",
+    "language": "en",
+    "supported_languages": "ar,en,bn",
+    "total_records": "99",
+    "created_at": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "data_format": "JSON",
+    "encoding": "UTF-8",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "identifier": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "name": "Multiple Islamic References",
+      "url": null,
+      "attribution": "Compiled and maintained by Noor Mohammad Siam"
+    },
+    "maintainer": "Noor Mohammad Siam",
+    "website": "https://noormohammadsiam.com"
+  },
+  "schema": {
+    "id": "Unique name identifier",
+    "arabic": "Name in Arabic",
+    "transliteration": {
+      "en": "Transliteration in English",
+      "bn": "Transliteration in Bengali"
+    },
+    "translation": {
+      "en": "Name translation in English",
+      "bn": "Name translation in Bengali"
+    },
+    "meaning": {
+      "en": "Detailed meaning in English",
+      "bn": "Detailed meaning in Bengali"
+    }
+  },
+  "names": [
+    {
+      "id": "1",
+      "arabic": "ٱلرَّحْمَٰنُ",
+      "transliteration": {
+        "en": "Ar-Rahman",
+        "bn": "আর-রহমান"
+      },
+      "translation": {
+        "en": "The Most Merciful",
+        "bn": "পরম করুণাময়"
+      },
+      "meaning": {
+        "en": "The One whose mercy is vast and encompasses all creation.",
+        "bn": "যাঁর রহমত ব্যাপক এবং সমগ্র সৃষ্টিকে পরিবেষ্টন করে।"
+      }
+    },
+    {
+      "id": "2",
+      "arabic": "ٱلرَّحِيمُ",
+      "transliteration": {
+        "en": "Ar-Raheem",
+        "bn": "আর-রহীম"
+      },
+      "translation": {
+        "en": "The Especially Merciful",
+        "bn": "অতি দয়ালু"
+      },
+      "meaning": {
+        "en": "The One who bestows abundant and special mercy.",
+        "bn": "যিনি অফুরন্ত ও বিশেষ রহমত দান করেন।"
+      }
+    },
+    {
+      "id": "3",
+      "arabic": "ٱلْمَلِكُ",
+      "transliteration": {
+        "en": "Al-Malik",
+        "bn": "আল-মালিক"
+      },
+      "translation": {
+        "en": "The King",
+        "bn": "সর্বময় অধিপতি"
+      },
+      "meaning": {
+        "en": "The sovereign Owner and Ruler of all existence.",
+        "bn": "সমস্ত সৃষ্টিজগতের প্রকৃত মালিক ও শাসক।"
+      }
+    },
+    {
+      "id": "4",
+      "arabic": "ٱلْقُدُّوسُ",
+      "transliteration": {
+        "en": "Al-Quddus",
+        "bn": "আল-কুদ্দূস"
+      },
+      "translation": {
+        "en": "The Most Holy",
+        "bn": "মহাপবিত্র"
+      },
+      "meaning": {
+        "en": "The One who is perfectly pure and free from every imperfection.",
+        "bn": "যিনি সব ধরনের অপূর্ণতা থেকে সম্পূর্ণ পবিত্র।"
+      }
+    },
+    {
+      "id": "5",
+      "arabic": "ٱلسَّلَامُ",
+      "transliteration": {
+        "en": "As-Salam",
+        "bn": "আস-সালাম"
+      },
+      "translation": {
+        "en": "The Source of Peace",
+        "bn": "শান্তির উৎস"
+      },
+      "meaning": {
+        "en": "The One who is free from نقص and grants peace and safety.",
+        "bn": "যিনি সব ত্রুটি থেকে মুক্ত এবং শান্তি ও নিরাপত্তা দান করেন।"
+      }
+    },
+    {
+      "id": "6",
+      "arabic": "ٱلْمُؤْمِنُ",
+      "transliteration": {
+        "en": "Al-Mu'min",
+        "bn": "আল-মু’মিন"
+      },
+      "translation": {
+        "en": "The Giver of Security",
+        "bn": "নিরাপত্তা দানকারী"
+      },
+      "meaning": {
+        "en": "The One who grants security and confirms the truth of His messengers.",
+        "bn": "যিনি নিরাপত্তা দান করেন এবং তাঁর রাসুলদের সত্যতা প্রমাণ করেন।"
+      }
+    },
+    {
+      "id": "7",
+      "arabic": "ٱلْمُهَيْمِنُ",
+      "transliteration": {
+        "en": "Al-Muhaymin",
+        "bn": "আল-মুহাইমিন"
+      },
+      "translation": {
+        "en": "The Guardian",
+        "bn": "মহান তত্ত্বাবধায়ক"
+      },
+      "meaning": {
+        "en": "The One who watches over, protects and witnesses all things.",
+        "bn": "যিনি সবকিছুর ওপর নজর রাখেন, সংরক্ষণ করেন ও সাক্ষী থাকেন।"
+      }
+    },
+    {
+      "id": "8",
+      "arabic": "ٱلْعَزِيزُ",
+      "transliteration": {
+        "en": "Al-Aziz",
+        "bn": "আল-আযীয"
+      },
+      "translation": {
+        "en": "The Almighty",
+        "bn": "পরাক্রমশালী"
+      },
+      "meaning": {
+        "en": "The One who is mighty, invincible and dominant.",
+        "bn": "যিনি মহাপরাক্রমশালী, অপ্রতিরোধ্য ও সর্বজয়ী।"
+      }
+    },
+    {
+      "id": "9",
+      "arabic": "ٱلْجَبَّارُ",
+      "transliteration": {
+        "en": "Al-Jabbar",
+        "bn": "আল-জাব্বার"
+      },
+      "translation": {
+        "en": "The Compeller",
+        "bn": "মহাপ্রতাপশালী"
+      },
+      "meaning": {
+        "en": "The One whose will is irresistibly fulfilled and who mends what is broken.",
+        "bn": "যাঁর ইচ্ছা অপ্রতিরোধ্যভাবে কার্যকর হয় এবং যিনি ভগ্ন বিষয় সংশোধন করেন।"
+      }
+    },
+    {
+      "id": "10",
+      "arabic": "ٱلْمُتَكَبِّرُ",
+      "transliteration": {
+        "en": "Al-Mutakabbir",
+        "bn": "আল-মুতাকাব্বির"
+      },
+      "translation": {
+        "en": "The Supreme",
+        "bn": "মহামহিম"
+      },
+      "meaning": {
+        "en": "The One who alone is truly great and above all imperfection.",
+        "bn": "যিনি একমাত্র প্রকৃত মহিমার অধিকারী এবং সব অপূর্ণতার ঊর্ধ্বে।"
+      }
+    },
+    {
+      "id": "11",
+      "arabic": "ٱلْخَٰلِقُ",
+      "transliteration": {
+        "en": "Al-Khaliq",
+        "bn": "আল-খালিক"
+      },
+      "translation": {
+        "en": "The Creator",
+        "bn": "সৃষ্টিকর্তা"
+      },
+      "meaning": {
+        "en": "The One who creates everything from nothing according to His wisdom.",
+        "bn": "যিনি নিজ প্রজ্ঞা অনুযায়ী সবকিছু সৃষ্টি করেন।"
+      }
+    },
+    {
+      "id": "12",
+      "arabic": "ٱلْبَارِئُ",
+      "transliteration": {
+        "en": "Al-Bari'",
+        "bn": "আল-বারি’"
+      },
+      "translation": {
+        "en": "The Originator",
+        "bn": "উদ্ভাবনকারী স্রষ্টা"
+      },
+      "meaning": {
+        "en": "The One who brings creation into existence and gives it its appointed form.",
+        "bn": "যিনি সৃষ্টিকে অস্তিত্ব দান করেন এবং নির্ধারিত আকৃতি দেন।"
+      }
+    },
+    {
+      "id": "13",
+      "arabic": "ٱلْمُصَوِّرُ",
+      "transliteration": {
+        "en": "Al-Musawwir",
+        "bn": "আল-মুসাওয়ির"
+      },
+      "translation": {
+        "en": "The Fashioner",
+        "bn": "আকৃতিদানকারী"
+      },
+      "meaning": {
+        "en": "The One who gives each creation its distinctive form.",
+        "bn": "যিনি প্রতিটি সৃষ্টিকে স্বতন্ত্র আকৃতি দান করেন।"
+      }
+    },
+    {
+      "id": "14",
+      "arabic": "ٱلْغَفَّارُ",
+      "transliteration": {
+        "en": "Al-Ghaffar",
+        "bn": "আল-গফ্ফার"
+      },
+      "translation": {
+        "en": "The All-Forgiving",
+        "bn": "বারবার ক্ষমাকারী"
+      },
+      "meaning": {
+        "en": "The One who repeatedly forgives the sins of those who repent.",
+        "bn": "যিনি তওবাকারীদের পাপ বারবার ক্ষমা করেন।"
+      }
+    },
+    {
+      "id": "15",
+      "arabic": "ٱلْقَهَّارُ",
+      "transliteration": {
+        "en": "Al-Qahhar",
+        "bn": "আল-ক্বাহার"
+      },
+      "translation": {
+        "en": "The Subduer",
+        "bn": "সর্বজয়ী"
+      },
+      "meaning": {
+        "en": "The One who has absolute power over all things.",
+        "bn": "যাঁর সবকিছুর ওপর পূর্ণ কর্তৃত্ব ও পরাক্রম রয়েছে।"
+      }
+    },
+    {
+      "id": "16",
+      "arabic": "ٱلْوَهَّابُ",
+      "transliteration": {
+        "en": "Al-Wahhab",
+        "bn": "আল-ওয়াহহাব"
+      },
+      "translation": {
+        "en": "The Bestower",
+        "bn": "মহাদাতা"
+      },
+      "meaning": {
+        "en": "The One who continually gives gifts and blessings without expecting return.",
+        "bn": "যিনি প্রতিদানের প্রত্যাশা ছাড়াই অনুগ্রহ ও নেয়ামত দান করেন।"
+      }
+    },
+    {
+      "id": "17",
+      "arabic": "ٱلرَّزَّاقُ",
+      "transliteration": {
+        "en": "Ar-Razzaq",
+        "bn": "আর-রজ্জাক্ব"
+      },
+      "translation": {
+        "en": "The Provider",
+        "bn": "রিযিকদাতা"
+      },
+      "meaning": {
+        "en": "The One who provides sustenance for all creatures.",
+        "bn": "যিনি সকল সৃষ্টির জীবিকা ও রিযিকের ব্যবস্থা করেন।"
+      }
+    },
+    {
+      "id": "18",
+      "arabic": "ٱلْفَتَّاحُ",
+      "transliteration": {
+        "en": "Al-Fattah",
+        "bn": "আল-ফাত্তাহ"
+      },
+      "translation": {
+        "en": "The Opener",
+        "bn": "বিজয়দানকারী"
+      },
+      "meaning": {
+        "en": "The One who opens the gates of mercy, provision and judgment.",
+        "bn": "যিনি রহমত, রিযিক ও ন্যায়বিচারের দ্বার উন্মুক্ত করেন।"
+      }
+    },
+    {
+      "id": "19",
+      "arabic": "ٱلْعَلِيمُ",
+      "transliteration": {
+        "en": "Al-Alim",
+        "bn": "আল-আলীম"
+      },
+      "translation": {
+        "en": "The All-Knowing",
+        "bn": "সর্বজ্ঞ"
+      },
+      "meaning": {
+        "en": "The One whose knowledge encompasses everything, seen and unseen.",
+        "bn": "যাঁর জ্ঞান দৃশ্য ও অদৃশ্য সবকিছুকে পরিবেষ্টন করে।"
+      }
+    },
+    {
+      "id": "20",
+      "arabic": "ٱلْقَابِضُ",
+      "transliteration": {
+        "en": "Al-Qabid",
+        "bn": "আল-ক্ববিদ্ব'"
+      },
+      "translation": {
+        "en": "The Withholder",
+        "bn": "নিয়ন্ত্রণকারী"
+      },
+      "meaning": {
+        "en": "The One who constricts provision or takes souls according to His wisdom.",
+        "bn": "যিনি নিজ প্রজ্ঞা অনুযায়ী রিযিক সংকুচিত করেন বা প্রাণ হরণ করেন।"
+      }
+    },
+    {
+      "id": "21",
+      "arabic": "ٱلْبَاسِطُ",
+      "transliteration": {
+        "en": "Al-Basit",
+        "bn": "আল-বাসিত"
+      },
+      "translation": {
+        "en": "The Extender",
+        "bn": "প্রশস্তকারী"
+      },
+      "meaning": {
+        "en": "The One who expands provision and grants abundance according to His wisdom.",
+        "bn": "যিনি নিজ প্রজ্ঞা অনুযায়ী রিযিক প্রশস্ত করেন ও প্রাচুর্য দান করেন।"
+      }
+    },
+    {
+      "id": "22",
+      "arabic": "ٱلْخَافِضُ",
+      "transliteration": {
+        "en": "Al-Khafid",
+        "bn": "আল-খফিদ্বু"
+      },
+      "translation": {
+        "en": "The Abaser",
+        "bn": "অবনতকারী"
+      },
+      "meaning": {
+        "en": "The One who lowers whom He wills with perfect justice.",
+        "bn": "যিনি পূর্ণ ন্যায়বিচারের সঙ্গে যাকে ইচ্ছা অবনত করেন।"
+      }
+    },
+    {
+      "id": "23",
+      "arabic": "ٱلرَّافِعُ",
+      "transliteration": {
+        "en": "Ar-Rafi",
+        "bn": "আর-রফীই'"
+      },
+      "translation": {
+        "en": "The Exalter",
+        "bn": "সমুন্নতকারী"
+      },
+      "meaning": {
+        "en": "The One who raises whom He wills in rank and honor.",
+        "bn": "যিনি যাকে ইচ্ছা মর্যাদা ও সম্মানে উন্নীত করেন।"
+      }
+    },
+    {
+      "id": "24",
+      "arabic": "ٱلْمُعِزُّ",
+      "transliteration": {
+        "en": "Al-Mu'izz",
+        "bn": "আল-মুই'জ্ব"
+      },
+      "translation": {
+        "en": "The Giver of Honor",
+        "bn": "সম্মানদাতা"
+      },
+      "meaning": {
+        "en": "The One who grants honor and strength to whom He wills.",
+        "bn": "যিনি যাকে ইচ্ছা সম্মান ও শক্তি দান করেন।"
+      }
+    },
+    {
+      "id": "25",
+      "arabic": "ٱلْمُذِلُّ",
+      "transliteration": {
+        "en": "Al-Mudhill",
+        "bn": "আল-মুযিল্ল"
+      },
+      "translation": {
+        "en": "The Humiliator",
+        "bn": "অপমানকারী"
+      },
+      "meaning": {
+        "en": "The One who brings low whom He wills with justice.",
+        "bn": "যিনি ন্যায়বিচার অনুযায়ী যাকে ইচ্ছা লাঞ্ছিত করেন।"
+      }
+    },
+    {
+      "id": "26",
+      "arabic": "ٱلسَّمِيعُ",
+      "transliteration": {
+        "en": "As-Sami",
+        "bn": "আস্-সামি'"
+      },
+      "translation": {
+        "en": "The All-Hearing",
+        "bn": "সর্বশ্রোতা"
+      },
+      "meaning": {
+        "en": "The One who hears every sound, prayer and whisper.",
+        "bn": "যিনি প্রতিটি আওয়াজ, প্রার্থনা ও ফিসফিসানি শোনেন।"
+      }
+    },
+    {
+      "id": "27",
+      "arabic": "ٱلْبَصِيرُ",
+      "transliteration": {
+        "en": "Al-Basir",
+        "bn": "আল-বাছীর"
+      },
+      "translation": {
+        "en": "The All-Seeing",
+        "bn": "সর্বদ্রষ্টা"
+      },
+      "meaning": {
+        "en": "The One who sees all things, however hidden or small.",
+        "bn": "যিনি যত গোপন বা ক্ষুদ্রই হোক, সবকিছু দেখেন।"
+      }
+    },
+    {
+      "id": "28",
+      "arabic": "ٱلْحَكَمُ",
+      "transliteration": {
+        "en": "Al-Hakam",
+        "bn": "আল-হা'কাম"
+      },
+      "translation": {
+        "en": "The Judge",
+        "bn": "মহাবিচারক"
+      },
+      "meaning": {
+        "en": "The One whose judgment is final, true and perfectly just.",
+        "bn": "যাঁর ফয়সালা চূড়ান্ত, সত্য ও সম্পূর্ণ ন্যায়সংগত।"
+      }
+    },
+    {
+      "id": "29",
+      "arabic": "ٱلْعَدْلُ",
+      "transliteration": {
+        "en": "Al-Adl",
+        "bn": "আল-আ'দল"
+      },
+      "translation": {
+        "en": "The Just",
+        "bn": "পরম ন্যায়বিচারক"
+      },
+      "meaning": {
+        "en": "The One who is perfectly just and never wrongs anyone.",
+        "bn": "যিনি পরিপূর্ণ ন্যায়পরায়ণ এবং কারও প্রতি জুলুম করেন না।"
+      }
+    },
+    {
+      "id": "30",
+      "arabic": "ٱللَّطِيفُ",
+      "transliteration": {
+        "en": "Al-Latif",
+        "bn": "আল-লাতীফ"
+      },
+      "translation": {
+        "en": "The Most Subtle and Kind",
+        "bn": "পরম সূক্ষ্মদর্শী ও অনুগ্রহশীল"
+      },
+      "meaning": {
+        "en": "The One who is subtle in knowledge and gentle in kindness.",
+        "bn": "যিনি সূক্ষ্ম বিষয়েও অবগত এবং বান্দাদের প্রতি পরম কোমল ও অনুগ্রহশীল।"
+      }
+    },
+    {
+      "id": "31",
+      "arabic": "ٱلْخَبِيرُ",
+      "transliteration": {
+        "en": "Al-Khabir",
+        "bn": "আল-খ'বীর"
+      },
+      "translation": {
+        "en": "The All-Aware",
+        "bn": "সর্ববিষয়ে অবহিত"
+      },
+      "meaning": {
+        "en": "The One who knows the inner reality of all things.",
+        "bn": "যিনি সবকিছুর অন্তর্নিহিত বাস্তবতা সম্পর্কে সম্পূর্ণ অবগত।"
+      }
+    },
+    {
+      "id": "32",
+      "arabic": "ٱلْحَلِيمُ",
+      "transliteration": {
+        "en": "Al-Halim",
+        "bn": "আল-হা'লীম"
+      },
+      "translation": {
+        "en": "The Forbearing",
+        "bn": "পরম সহনশীল"
+      },
+      "meaning": {
+        "en": "The One who does not hasten to punish despite having full power.",
+        "bn": "যিনি পূর্ণ ক্ষমতা থাকা সত্ত্বেও শাস্তি দিতে তাড়াহুড়া করেন না।"
+      }
+    },
+    {
+      "id": "33",
+      "arabic": "ٱلْعَظِيمُ",
+      "transliteration": {
+        "en": "Al-Azim",
+        "bn": "আল-আ'জীম"
+      },
+      "translation": {
+        "en": "The Magnificent",
+        "bn": "মহামহিমান্বিত"
+      },
+      "meaning": {
+        "en": "The One whose greatness is beyond all comparison.",
+        "bn": "যাঁর মহত্ত্ব তুলনাহীন ও সকল কল্পনার ঊর্ধ্বে।"
+      }
+    },
+    {
+      "id": "34",
+      "arabic": "ٱلْغَفُورُ",
+      "transliteration": {
+        "en": "Al-Ghafur",
+        "bn": "আল-গফূর"
+      },
+      "translation": {
+        "en": "The All-Forgiving",
+        "bn": "অত্যন্ত ক্ষমাশীল"
+      },
+      "meaning": {
+        "en": "The One who forgives abundantly and conceals faults.",
+        "bn": "যিনি ব্যাপকভাবে ক্ষমা করেন এবং দোষত্রুটি আড়াল করেন।"
+      }
+    },
+    {
+      "id": "35",
+      "arabic": "ٱلشَّكُورُ",
+      "transliteration": {
+        "en": "Ash-Shakur",
+        "bn": "আশ্-শাকুর"
+      },
+      "translation": {
+        "en": "The Appreciative",
+        "bn": "গুণগ্রাহী"
+      },
+      "meaning": {
+        "en": "The One who greatly rewards even small acts of goodness.",
+        "bn": "যিনি সামান্য সৎকাজেরও বহু গুণ প্রতিদান দেন।"
+      }
+    },
+    {
+      "id": "36",
+      "arabic": "ٱلْعَلِيُّ",
+      "transliteration": {
+        "en": "Al-Aliyy",
+        "bn": "আল-আ'লিইউ"
+      },
+      "translation": {
+        "en": "The Most High",
+        "bn": "উচ্চ-মর্যাদাশীল"
+      },
+      "meaning": {
+        "en": "The One who is exalted above all creation in status and power.",
+        "bn": "যিনি মর্যাদা ও ক্ষমতায় সমগ্র সৃষ্টির ঊর্ধ্বে।"
+      }
+    },
+    {
+      "id": "37",
+      "arabic": "ٱلْكَبِيرُ",
+      "transliteration": {
+        "en": "Al-Kabir",
+        "bn": "আল-কাবীর"
+      },
+      "translation": {
+        "en": "The Most Great",
+        "bn": "সুমহান"
+      },
+      "meaning": {
+        "en": "The One whose greatness is absolute.",
+        "bn": "যাঁর মহত্ত্ব পরম ও অসীম।"
+      }
+    },
+    {
+      "id": "38",
+      "arabic": "ٱلْحَفِيظُ",
+      "transliteration": {
+        "en": "Al-Hafiz",
+        "bn": "আল-হা'ফীজ"
+      },
+      "translation": {
+        "en": "The Preserver",
+        "bn": "সংরক্ষণকারী"
+      },
+      "meaning": {
+        "en": "The One who protects and preserves all things.",
+        "bn": "যিনি সবকিছু সংরক্ষণ ও রক্ষা করেন।"
+      }
+    },
+    {
+      "id": "39",
+      "arabic": "ٱلْمُقِيتُ",
+      "transliteration": {
+        "en": "Al-Muqit",
+        "bn": "আল-মুক্বীত"
+      },
+      "translation": {
+        "en": "The Sustainer",
+        "bn": "জীবনধারণের উপকরণদাতা"
+      },
+      "meaning": {
+        "en": "The One who provides sustenance and has power over all things.",
+        "bn": "যিনি জীবিকা ও শক্তি জোগান এবং সবকিছুর ওপর ক্ষমতাবান।"
+      }
+    },
+    {
+      "id": "40",
+      "arabic": "ٱلْحَسِيبُ",
+      "transliteration": {
+        "en": "Al-Hasib",
+        "bn": "আল-হাসীব"
+      },
+      "translation": {
+        "en": "The Reckoner",
+        "bn": "হিসাবগ্রহণকারী"
+      },
+      "meaning": {
+        "en": "The One who is sufficient and takes account of all deeds.",
+        "bn": "যিনি যথেষ্ট এবং সকল কর্মের হিসাব গ্রহণ করেন।"
+      }
+    },
+    {
+      "id": "41",
+      "arabic": "ٱلْجَلِيلُ",
+      "transliteration": {
+        "en": "Al-Jalil",
+        "bn": "আল-জালীল"
+      },
+      "translation": {
+        "en": "The Majestic",
+        "bn": "পরম মর্যাদার অধিকারী"
+      },
+      "meaning": {
+        "en": "The One who possesses supreme majesty and grandeur.",
+        "bn": "যিনি সর্বোচ্চ মহিমা ও গৌরবের অধিকারী।"
+      }
+    },
+    {
+      "id": "42",
+      "arabic": "ٱلْكَرِيمُ",
+      "transliteration": {
+        "en": "Al-Karim",
+        "bn": "আল-কারীম"
+      },
+      "translation": {
+        "en": "The Most Generous",
+        "bn": "মহানুভব ও দানশীল"
+      },
+      "meaning": {
+        "en": "The One whose generosity and nobility are boundless.",
+        "bn": "যাঁর মহানুভবতা ও দানশীলতা সীমাহীন।"
+      }
+    },
+    {
+      "id": "43",
+      "arabic": "ٱلرَّقِيبُ",
+      "transliteration": {
+        "en": "Ar-Raqib",
+        "bn": "আর-রক্বীব"
+      },
+      "translation": {
+        "en": "The Watchful",
+        "bn": "সর্বক্ষণ পর্যবেক্ষণকারী"
+      },
+      "meaning": {
+        "en": "The One who constantly observes and watches over all things.",
+        "bn": "যিনি সর্বদা সবকিছুর ওপর নজর রাখেন।"
+      }
+    },
+    {
+      "id": "44",
+      "arabic": "ٱلْمُجِيبُ",
+      "transliteration": {
+        "en": "Al-Mujib",
+        "bn": "আল-মুজীব"
+      },
+      "translation": {
+        "en": "The Responsive",
+        "bn": "দোয়া কবুলকারী"
+      },
+      "meaning": {
+        "en": "The One who responds to the supplications of His servants.",
+        "bn": "যিনি তাঁর বান্দাদের প্রার্থনায় সাড়া দেন।"
+      }
+    },
+    {
+      "id": "45",
+      "arabic": "ٱلْوَاسِعُ",
+      "transliteration": {
+        "en": "Al-Wasi",
+        "bn": "আল-ওয়াসি‘"
+      },
+      "translation": {
+        "en": "The All-Encompassing",
+        "bn": "সর্বব্যাপী"
+      },
+      "meaning": {
+        "en": "The One whose knowledge, mercy and generosity are vast.",
+        "bn": "যাঁর জ্ঞান, রহমত ও অনুগ্রহ ব্যাপক ও অসীম।"
+      }
+    },
+    {
+      "id": "46",
+      "arabic": "ٱلْحَكِيمُ",
+      "transliteration": {
+        "en": "Al-Hakim",
+        "bn": "আল-হাকীম"
+      },
+      "translation": {
+        "en": "The All-Wise",
+        "bn": "প্রজ্ঞাময়"
+      },
+      "meaning": {
+        "en": "The One whose every decree and action is full of wisdom.",
+        "bn": "যাঁর প্রতিটি সিদ্ধান্ত ও কাজ প্রজ্ঞাপূর্ণ।"
+      }
+    },
+    {
+      "id": "47",
+      "arabic": "ٱلْوَدُودُ",
+      "transliteration": {
+        "en": "Al-Wadud",
+        "bn": "আল-ওয়াদূদ"
+      },
+      "translation": {
+        "en": "The Most Loving",
+        "bn": "পরম স্নেহশীল"
+      },
+      "meaning": {
+        "en": "The One who loves His righteous servants and is worthy of love.",
+        "bn": "যিনি তাঁর নেক বান্দাদের ভালোবাসেন এবং ভালোবাসা পাওয়ার সর্বাধিক যোগ্য।"
+      }
+    },
+    {
+      "id": "48",
+      "arabic": "ٱلْمَجِيدُ",
+      "transliteration": {
+        "en": "Al-Majid",
+        "bn": "আল-মাজীদ"
+      },
+      "translation": {
+        "en": "The Most Glorious",
+        "bn": "মহাগৌরবময়"
+      },
+      "meaning": {
+        "en": "The One who is supremely glorious, noble and honorable.",
+        "bn": "যিনি সর্বোচ্চ গৌরব, মহত্ত্ব ও সম্মানের অধিকারী।"
+      }
+    },
+    {
+      "id": "49",
+      "arabic": "ٱلْبَاعِثُ",
+      "transliteration": {
+        "en": "Al-Ba'ith",
+        "bn": "আল-বাই'ছ'"
+      },
+      "translation": {
+        "en": "The Resurrector",
+        "bn": "পুনরুত্থানকারী"
+      },
+      "meaning": {
+        "en": "The One who raises the dead and sends messengers.",
+        "bn": "যিনি মৃতদের পুনরুত্থিত করেন এবং রাসুল প্রেরণ করেন।"
+      }
+    },
+    {
+      "id": "50",
+      "arabic": "ٱلشَّهِيدُ",
+      "transliteration": {
+        "en": "Ash-Shahid",
+        "bn": "আশ্-শাহীদ"
+      },
+      "translation": {
+        "en": "The Witness",
+        "bn": "সর্বসাক্ষী"
+      },
+      "meaning": {
+        "en": "The One who witnesses everything and nothing is hidden from Him.",
+        "bn": "যিনি সবকিছুর সাক্ষী; তাঁর কাছ থেকে কিছুই গোপন নয়।"
+      }
+    },
+    {
+      "id": "51",
+      "arabic": "ٱلْحَقُّ",
+      "transliteration": {
+        "en": "Al-Haqq",
+        "bn": "আল-হা'ক্ব"
+      },
+      "translation": {
+        "en": "The Truth",
+        "bn": "চিরসত্য"
+      },
+      "meaning": {
+        "en": "The One who is the ultimate reality and whose promise is true.",
+        "bn": "যিনি চূড়ান্ত সত্য এবং যাঁর প্রতিশ্রুতি সত্য।"
+      }
+    },
+    {
+      "id": "52",
+      "arabic": "ٱلْوَكِيلُ",
+      "transliteration": {
+        "en": "Al-Wakil",
+        "bn": "আল-ওয়াকীল"
+      },
+      "translation": {
+        "en": "The Trustee",
+        "bn": "পরম কর্মবিধায়ক"
+      },
+      "meaning": {
+        "en": "The One who can be relied upon and manages all affairs.",
+        "bn": "যাঁর ওপর নির্ভর করা যায় এবং যিনি সকল বিষয় পরিচালনা করেন।"
+      }
+    },
+    {
+      "id": "53",
+      "arabic": "ٱلْقَوِيُّ",
+      "transliteration": {
+        "en": "Al-Qawiyy",
+        "bn": "আল-ক্বউইউ"
+      },
+      "translation": {
+        "en": "The All-Strong",
+        "bn": "মহাশক্তিধর"
+      },
+      "meaning": {
+        "en": "The One whose strength is perfect and inexhaustible.",
+        "bn": "যাঁর শক্তি পরিপূর্ণ ও অফুরন্ত।"
+      }
+    },
+    {
+      "id": "54",
+      "arabic": "ٱلْمَتِينُ",
+      "transliteration": {
+        "en": "Al-Matin",
+        "bn": "আল-মাতীন"
+      },
+      "translation": {
+        "en": "The Firm",
+        "bn": "সুদৃঢ়"
+      },
+      "meaning": {
+        "en": "The One whose power and strength are unwavering.",
+        "bn": "যাঁর ক্ষমতা ও শক্তি অটল ও অবিচল।"
+      }
+    },
+    {
+      "id": "55",
+      "arabic": "ٱلْوَلِيُّ",
+      "transliteration": {
+        "en": "Al-Waliyy",
+        "bn": "আল-ওয়ালিইউ"
+      },
+      "translation": {
+        "en": "The Protecting Friend",
+        "bn": "অভিভাবক ও সাহায্যকারী"
+      },
+      "meaning": {
+        "en": "The One who protects, supports and befriends the believers.",
+        "bn": "যিনি মুমিনদের অভিভাবক, সাহায্যকারী ও সহায়।"
+      }
+    },
+    {
+      "id": "56",
+      "arabic": "ٱلْحَمِيدُ",
+      "transliteration": {
+        "en": "Al-Hamid",
+        "bn": "আল-হা'মীদ"
+      },
+      "translation": {
+        "en": "The Praiseworthy",
+        "bn": "সকল প্রশংসার অধিকারী"
+      },
+      "meaning": {
+        "en": "The One who is worthy of all praise in every circumstance.",
+        "bn": "যিনি সর্বাবস্থায় সকল প্রশংসার অধিকারী।"
+      }
+    },
+    {
+      "id": "57",
+      "arabic": "ٱلْمُحْصِي",
+      "transliteration": {
+        "en": "Al-Muhsi",
+        "bn": "আল-মুহছী"
+      },
+      "translation": {
+        "en": "The Enumerator",
+        "bn": "সকল কিছুর হিসাবরক্ষক"
+      },
+      "meaning": {
+        "en": "The One who knows and enumerates everything precisely.",
+        "bn": "যিনি প্রতিটি বিষয় নিখুঁতভাবে জানেন ও গণনা করেন।"
+      }
+    },
+    {
+      "id": "58",
+      "arabic": "ٱلْمُبْدِئُ",
+      "transliteration": {
+        "en": "Al-Mubdi",
+        "bn": "আল-মুব্দি'"
+      },
+      "translation": {
+        "en": "The Originator",
+        "bn": "প্রথমবার সৃষ্টিকারী"
+      },
+      "meaning": {
+        "en": "The One who begins creation without any precedent.",
+        "bn": "যিনি কোনো পূর্বদৃষ্টান্ত ছাড়াই প্রথমবার সৃষ্টি করেন।"
+      }
+    },
+    {
+      "id": "59",
+      "arabic": "ٱلْمُعِيدُ",
+      "transliteration": {
+        "en": "Al-Mu'id",
+        "bn": "আল-মুঈ'দ"
+      },
+      "translation": {
+        "en": "The Restorer",
+        "bn": "পুনরায় সৃষ্টিকারী"
+      },
+      "meaning": {
+        "en": "The One who brings creation back after its end.",
+        "bn": "যিনি সৃষ্টির অবসানের পর পুনরায় তা ফিরিয়ে আনেন।"
+      }
+    },
+    {
+      "id": "60",
+      "arabic": "ٱلْمُحْيِي",
+      "transliteration": {
+        "en": "Al-Muhyi",
+        "bn": "আল-মুহ'য়ী"
+      },
+      "translation": {
+        "en": "The Giver of Life",
+        "bn": "জীবনদানকারী"
+      },
+      "meaning": {
+        "en": "The One who gives life to whom and what He wills.",
+        "bn": "যিনি যাকে ও যা ইচ্ছা জীবন দান করেন।"
+      }
+    },
+    {
+      "id": "61",
+      "arabic": "ٱلْمُمِيتُ",
+      "transliteration": {
+        "en": "Al-Mumit",
+        "bn": "আল-মুমীত"
+      },
+      "translation": {
+        "en": "The Bringer of Death",
+        "bn": "মৃত্যুদানকারী"
+      },
+      "meaning": {
+        "en": "The One who ordains death for every living being.",
+        "bn": "যিনি প্রত্যেক জীবের জন্য মৃত্যুর বিধান করেন।"
+      }
+    },
+    {
+      "id": "62",
+      "arabic": "ٱلْحَيُّ",
+      "transliteration": {
+        "en": "Al-Hayy",
+        "bn": "আল-হাইয়্যু"
+      },
+      "translation": {
+        "en": "The Ever-Living",
+        "bn": "চিরঞ্জীব"
+      },
+      "meaning": {
+        "en": "The One whose life is perfect and everlasting.",
+        "bn": "যাঁর জীবন পরিপূর্ণ ও চিরস্থায়ী।"
+      }
+    },
+    {
+      "id": "63",
+      "arabic": "ٱلْقَيُّومُ",
+      "transliteration": {
+        "en": "Al-Qayyum",
+        "bn": "আল-ক্বাইয়্যুম"
+      },
+      "translation": {
+        "en": "The Self-Subsisting Sustainer",
+        "bn": "স্বয়ংসম্পূর্ণ ও সবকিছুর ধারক"
+      },
+      "meaning": {
+        "en": "The One who sustains Himself and all that exists.",
+        "bn": "যিনি নিজে অমুখাপেক্ষী এবং সমগ্র সৃষ্টিকে ধারণ ও পরিচালনা করেন।"
+      }
+    },
+    {
+      "id": "64",
+      "arabic": "ٱلْوَاجِدُ",
+      "transliteration": {
+        "en": "Al-Wajid",
+        "bn": "আল-ওয়াজিদ"
+      },
+      "translation": {
+        "en": "The Finder",
+        "bn": "অভাবহীন"
+      },
+      "meaning": {
+        "en": "The One who lacks nothing and finds whatever He wills.",
+        "bn": "যাঁর কোনো কিছুর অভাব নেই এবং যিনি যা ইচ্ছা তা লাভ করেন।"
+      }
+    },
+    {
+      "id": "65",
+      "arabic": "ٱلْمَاجِدُ",
+      "transliteration": {
+        "en": "Al-Majid",
+        "bn": "আল-মাজিদ"
+      },
+      "translation": {
+        "en": "The Noble",
+        "bn": "মহিমান্বিত"
+      },
+      "meaning": {
+        "en": "The One who is noble, magnificent and generous.",
+        "bn": "যিনি মহৎ, মহান ও উদার।"
+      }
+    },
+    {
+      "id": "66",
+      "arabic": "ٱلْوَاحِدُ",
+      "transliteration": {
+        "en": "Al-Wahid",
+        "bn": "আল-ওয়াহিদ"
+      },
+      "translation": {
+        "en": "The One",
+        "bn": "এক ও অদ্বিতীয়"
+      },
+      "meaning": {
+        "en": "The One who has no partner or equal.",
+        "bn": "যাঁর কোনো শরিক বা সমকক্ষ নেই।"
+      }
+    },
+    {
+      "id": "67",
+      "arabic": "ٱلْأَحَدُ",
+      "transliteration": {
+        "en": "Al-Ahad",
+        "bn": "আল-আহাদ"
+      },
+      "translation": {
+        "en": "The Unique One",
+        "bn": "একক ও অদ্বিতীয়"
+      },
+      "meaning": {
+        "en": "The One who is uniquely one, indivisible and incomparable.",
+        "bn": "যিনি একক, অবিভাজ্য ও অতুলনীয়।"
+      }
+    },
+    {
+      "id": "68",
+      "arabic": "ٱلصَّمَدُ",
+      "transliteration": {
+        "en": "As-Samad",
+        "bn": "আছ্-ছমাদ"
+      },
+      "translation": {
+        "en": "The Eternal Refuge",
+        "bn": "অমুখাপেক্ষী আশ্রয়স্থল"
+      },
+      "meaning": {
+        "en": "The One upon whom all depend, while He depends on none.",
+        "bn": "যাঁর ওপর সবাই নির্ভরশীল, অথচ তিনি কারও মুখাপেক্ষী নন।"
+      }
+    },
+    {
+      "id": "69",
+      "arabic": "ٱلْقَادِرُ",
+      "transliteration": {
+        "en": "Al-Qadir",
+        "bn": "আল-ক্বদির"
+      },
+      "translation": {
+        "en": "The All-Powerful",
+        "bn": "সর্বক্ষমতাবান"
+      },
+      "meaning": {
+        "en": "The One who has power over all things.",
+        "bn": "যিনি সবকিছুর ওপর ক্ষমতাবান।"
+      }
+    },
+    {
+      "id": "70",
+      "arabic": "ٱلْمُقْتَدِرُ",
+      "transliteration": {
+        "en": "Al-Muqtadir",
+        "bn": "আল-মুক্ব্তাদির"
+      },
+      "translation": {
+        "en": "The Omnipotent",
+        "bn": "সর্বময় ক্ষমতার অধিকারী"
+      },
+      "meaning": {
+        "en": "The One whose power is absolute and perfectly effective.",
+        "bn": "যাঁর ক্ষমতা পরম এবং সম্পূর্ণ কার্যকর।"
+      }
+    },
+    {
+      "id": "71",
+      "arabic": "ٱلْمُقَدِّمُ",
+      "transliteration": {
+        "en": "Al-Muqaddim",
+        "bn": "আল-মুক্বদ্দিম"
+      },
+      "translation": {
+        "en": "The Expediter",
+        "bn": "অগ্রসরকারী"
+      },
+      "meaning": {
+        "en": "The One who brings forward whom or what He wills.",
+        "bn": "যিনি যাকে বা যা ইচ্ছা অগ্রসর করেন।"
+      }
+    },
+    {
+      "id": "72",
+      "arabic": "ٱلْمُؤَخِّرُ",
+      "transliteration": {
+        "en": "Al-Mu'akhkhir",
+        "bn": "আল-মুয়াক্খির"
+      },
+      "translation": {
+        "en": "The Delayer",
+        "bn": "অবকাশ দানকারী"
+      },
+      "meaning": {
+        "en": "The One who puts back whom or what He wills.",
+        "bn": "যিনি যাকে বা যা ইচ্ছা পিছিয়ে দেন।"
+      }
+    },
+    {
+      "id": "73",
+      "arabic": "ٱلْأَوَّلُ",
+      "transliteration": {
+        "en": "Al-Awwal",
+        "bn": "আল-আউয়াল"
+      },
+      "translation": {
+        "en": "The First",
+        "bn": "অনাদি"
+      },
+      "meaning": {
+        "en": "The One who existed before everything; nothing precedes Him.",
+        "bn": "যিনি সবকিছুর আগে ছিলেন; তাঁর আগে কিছুই নেই।"
+      }
+    },
+    {
+      "id": "74",
+      "arabic": "ٱلْآخِرُ",
+      "transliteration": {
+        "en": "Al-Akhir",
+        "bn": "আল-আখির"
+      },
+      "translation": {
+        "en": "The Last",
+        "bn": "অনন্ত"
+      },
+      "meaning": {
+        "en": "The One who remains after everything; nothing outlasts Him.",
+        "bn": "যিনি সবকিছুর পরও থাকবেন; তাঁর পরে কিছুই থাকবে না।"
+      }
+    },
+    {
+      "id": "75",
+      "arabic": "ٱلظَّاهِرُ",
+      "transliteration": {
+        "en": "Az-Zahir",
+        "bn": "আজ-জ'হির"
+      },
+      "translation": {
+        "en": "The Manifest",
+        "bn": "সুস্পষ্ট"
+      },
+      "meaning": {
+        "en": "The One whose signs and supremacy are evident above all.",
+        "bn": "যাঁর নিদর্শন ও শ্রেষ্ঠত্ব সবকিছুর ঊর্ধ্বে সুস্পষ্ট।"
+      }
+    },
+    {
+      "id": "76",
+      "arabic": "ٱلْبَاطِنُ",
+      "transliteration": {
+        "en": "Al-Batin",
+        "bn": "আল-বাত্বিন"
+      },
+      "translation": {
+        "en": "The Hidden",
+        "bn": "অদৃশ্য ও অন্তর্নিহিত"
+      },
+      "meaning": {
+        "en": "The One who is beyond perception and knows the innermost realities.",
+        "bn": "যিনি ইন্দ্রিয়গ্রাহ্যতার ঊর্ধ্বে এবং অন্তর্নিহিত সব বাস্তবতা জানেন।"
+      }
+    },
+    {
+      "id": "77",
+      "arabic": "ٱلْوَالِي",
+      "transliteration": {
+        "en": "Al-Wali",
+        "bn": "আল-ওয়ালী"
+      },
+      "translation": {
+        "en": "The Governor",
+        "bn": "সর্বময় কর্তৃত্বশীল"
+      },
+      "meaning": {
+        "en": "The One who governs and directs all affairs.",
+        "bn": "যিনি সকল বিষয় পরিচালনা ও নিয়ন্ত্রণ করেন।"
+      }
+    },
+    {
+      "id": "78",
+      "arabic": "ٱلْمُتَعَالِي",
+      "transliteration": {
+        "en": "Al-Muta'ali",
+        "bn": "আল-মুতাআ'লি"
+      },
+      "translation": {
+        "en": "The Most Exalted",
+        "bn": "সর্বোচ্চ মর্যাদার অধিকারী"
+      },
+      "meaning": {
+        "en": "The One who is exalted far above every imperfection.",
+        "bn": "যিনি সব অপূর্ণতার বহু ঊর্ধ্বে সমুন্নত।"
+      }
+    },
+    {
+      "id": "79",
+      "arabic": "ٱلْبَرُّ",
+      "transliteration": {
+        "en": "Al-Barr",
+        "bn": "আল-বার্"
+      },
+      "translation": {
+        "en": "The Source of Goodness",
+        "bn": "পরম কল্যাণময়"
+      },
+      "meaning": {
+        "en": "The One who is kind, benevolent and abundantly good to His creation.",
+        "bn": "যিনি তাঁর সৃষ্টির প্রতি পরম সদয়, অনুগ্রহশীল ও কল্যাণকারী।"
+      }
+    },
+    {
+      "id": "80",
+      "arabic": "ٱلتَّوَابُ",
+      "transliteration": {
+        "en": "At-Tawwab",
+        "bn": "আত্-তাওয়াব"
+      },
+      "translation": {
+        "en": "The Accepter of Repentance",
+        "bn": "তওবা কবুলকারী"
+      },
+      "meaning": {
+        "en": "The One who continually accepts the repentance of His servants.",
+        "bn": "যিনি বারবার তাঁর বান্দাদের তওবা কবুল করেন।"
+      }
+    },
+    {
+      "id": "81",
+      "arabic": "ٱلْمُنْتَقِمُ",
+      "transliteration": {
+        "en": "Al-Muntaqim",
+        "bn": "আল-মুনতাক্বিম"
+      },
+      "translation": {
+        "en": "The Just Retributor",
+        "bn": "প্রতিফল প্রদানকারী"
+      },
+      "meaning": {
+        "en": "The One who justly requites those who persist in wrongdoing.",
+        "bn": "যিনি অন্যায়ে অবিচলদের ন্যায়সংগত প্রতিফল প্রদান করেন।"
+      }
+    },
+    {
+      "id": "82",
+      "arabic": "ٱلْعَفُوُّ",
+      "transliteration": {
+        "en": "Al-Afuww",
+        "bn": "আল-আ'ফঊ"
+      },
+      "translation": {
+        "en": "The Pardoner",
+        "bn": "পরম মার্জনাকারী"
+      },
+      "meaning": {
+        "en": "The One who erases sins and pardons His servants.",
+        "bn": "যিনি পাপ মুছে দেন এবং তাঁর বান্দাদের ক্ষমা করেন।"
+      }
+    },
+    {
+      "id": "83",
+      "arabic": "ٱلرَّءُوفُ",
+      "transliteration": {
+        "en": "Ar-Ra'uf",
+        "bn": "আর-রউফ"
+      },
+      "translation": {
+        "en": "The Most Kind",
+        "bn": "পরম স্নেহশীল"
+      },
+      "meaning": {
+        "en": "The One who is extremely compassionate toward His servants.",
+        "bn": "যিনি তাঁর বান্দাদের প্রতি অত্যন্ত স্নেহশীল ও দয়াপরবশ।"
+      }
+    },
+    {
+      "id": "84",
+      "arabic": "مَالِكُ ٱلْمُلْكِ",
+      "transliteration": {
+        "en": "Malik-ul-Mulk",
+        "bn": "মালিকুল-মুলক"
+      },
+      "translation": {
+        "en": "Owner of All Sovereignty",
+        "bn": "সার্বভৌমত্বের মালিক"
+      },
+      "meaning": {
+        "en": "The One who owns and bestows all dominion.",
+        "bn": "যিনি সমগ্র রাজত্বের মালিক এবং যাকে ইচ্ছা কর্তৃত্ব দান করেন।"
+      }
+    },
+    {
+      "id": "85",
+      "arabic": "ذُو ٱلْجَلَالِ وَٱلْإِكْرَامِ",
+      "transliteration": {
+        "en": "Dhul-Jalali wal-Ikram",
+        "bn": "যুল-জালালি ওয়াল-ইকরাম"
+      },
+      "translation": {
+        "en": "Lord of Majesty and Honor",
+        "bn": "মহিমা ও সম্মানের অধিকারী"
+      },
+      "meaning": {
+        "en": "The One who possesses majesty, glory and generosity.",
+        "bn": "যিনি মহিমা, গৌরব ও মহানুভবতার অধিকারী।"
+      }
+    },
+    {
+      "id": "86",
+      "arabic": "ٱلْمُقْسِطُ",
+      "transliteration": {
+        "en": "Al-Muqsit",
+        "bn": "আল-মুক্ব্সিত"
+      },
+      "translation": {
+        "en": "The Equitable",
+        "bn": "ন্যায়বিচারক"
+      },
+      "meaning": {
+        "en": "The One who establishes justice and fairness.",
+        "bn": "যিনি ন্যায় ও ইনসাফ প্রতিষ্ঠা করেন।"
+      }
+    },
+    {
+      "id": "87",
+      "arabic": "ٱلْجَامِعُ",
+      "transliteration": {
+        "en": "Al-Jami",
+        "bn": "আল-জামিই'"
+      },
+      "translation": {
+        "en": "The Gatherer",
+        "bn": "একত্রকারী"
+      },
+      "meaning": {
+        "en": "The One who gathers all creation on the Day of Judgment.",
+        "bn": "যিনি কিয়ামতের দিন সমগ্র সৃষ্টিকে একত্র করবেন।"
+      }
+    },
+    {
+      "id": "88",
+      "arabic": "ٱلْغَنِيُّ",
+      "transliteration": {
+        "en": "Al-Ghaniyy",
+        "bn": "আল-গণিই'"
+      },
+      "translation": {
+        "en": "The Self-Sufficient",
+        "bn": "অমুখাপেক্ষী"
+      },
+      "meaning": {
+        "en": "The One who is completely free of need, while all depend on Him.",
+        "bn": "যিনি সম্পূর্ণ অমুখাপেক্ষী, আর সবাই তাঁর মুখাপেক্ষী।"
+      }
+    },
+    {
+      "id": "89",
+      "arabic": "ٱلْمُغْنِيُ",
+      "transliteration": {
+        "en": "Al-Mughni",
+        "bn": "আল-মুগণিই'"
+      },
+      "translation": {
+        "en": "The Enricher",
+        "bn": "অভাবমুক্তকারী"
+      },
+      "meaning": {
+        "en": "The One who enriches and satisfies the needs of whom He wills.",
+        "bn": "যিনি যাকে ইচ্ছা অভাবমুক্ত করেন ও প্রয়োজন পূরণ করেন।"
+      }
+    },
+    {
+      "id": "90",
+      "arabic": "ٱلْمَانِعُ",
+      "transliteration": {
+        "en": "Al-Mani",
+        "bn": "আল-মানিই'"
+      },
+      "translation": {
+        "en": "The Preventer",
+        "bn": "নিবারণকারী"
+      },
+      "meaning": {
+        "en": "The One who withholds or prevents what He wills according to His wisdom.",
+        "bn": "যিনি নিজ প্রজ্ঞা অনুযায়ী যা ইচ্ছা প্রতিহত বা আটকে রাখেন।"
+      }
+    },
+    {
+      "id": "91",
+      "arabic": "ٱلضَّارُّ",
+      "transliteration": {
+        "en": "Ad-Darr",
+        "bn": "আয্-যর"
+      },
+      "translation": {
+        "en": "The Creator of Harm",
+        "bn": "ক্ষতি ঘটানোর ক্ষমতার অধিকারী"
+      },
+      "meaning": {
+        "en": "The One who allows adversity to occur according to His wisdom.",
+        "bn": "যিনি নিজ প্রজ্ঞা অনুযায়ী বিপদ-আপদ ঘটতে দেন।"
+      }
+    },
+    {
+      "id": "92",
+      "arabic": "ٱلنَّافِعُ",
+      "transliteration": {
+        "en": "An-Nafi",
+        "bn": "আন্-নাফিই'"
+      },
+      "translation": {
+        "en": "The Benefactor",
+        "bn": "উপকারকারী"
+      },
+      "meaning": {
+        "en": "The One who grants benefit and goodness to whom He wills.",
+        "bn": "যিনি যাকে ইচ্ছা উপকার ও কল্যাণ দান করেন।"
+      }
+    },
+    {
+      "id": "93",
+      "arabic": "ٱلنُّورُ",
+      "transliteration": {
+        "en": "An-Nur",
+        "bn": "আন্-নূর"
+      },
+      "translation": {
+        "en": "The Light",
+        "bn": "পরম-আলো"
+      },
+      "meaning": {
+        "en": "The One who is the Light of the heavens and the earth.",
+        "bn": "যিনি আসমানসমূহ ও জমিনের নূর।"
+      }
+    },
+    {
+      "id": "94",
+      "arabic": "ٱلْهَادِي",
+      "transliteration": {
+        "en": "Al-Hadi",
+        "bn": "আল-হাদী"
+      },
+      "translation": {
+        "en": "The Guide",
+        "bn": "পথপ্রদর্শক"
+      },
+      "meaning": {
+        "en": "The One who guides His creation to the truth and the straight path.",
+        "bn": "যিনি তাঁর সৃষ্টিকে সত্য ও সরল পথের দিশা দেন।"
+      }
+    },
+    {
+      "id": "95",
+      "arabic": "ٱلْبَدِيعُ",
+      "transliteration": {
+        "en": "Al-Badi",
+        "bn": "আল-বাদীই'"
+      },
+      "translation": {
+        "en": "The Incomparable Originator",
+        "bn": "অতুলনীয় সৃষ্টিকর্তা"
+      },
+      "meaning": {
+        "en": "The One who originates creation in a unique way without precedent.",
+        "bn": "যিনি কোনো পূর্বদৃষ্টান্ত ছাড়াই অনন্যভাবে সৃষ্টি করেন।"
+      }
+    },
+    {
+      "id": "96",
+      "arabic": "ٱلْبَاقِي",
+      "transliteration": {
+        "en": "Al-Baqi",
+        "bn": "আল-বাক্বী"
+      },
+      "translation": {
+        "en": "The Everlasting",
+        "bn": "চিরস্থায়ী"
+      },
+      "meaning": {
+        "en": "The One who remains forever and never perishes.",
+        "bn": "যিনি চিরকাল অবশিষ্ট থাকেন এবং কখনো বিলুপ্ত হন না।"
+      }
+    },
+    {
+      "id": "97",
+      "arabic": "ٱلْوَارِثُ",
+      "transliteration": {
+        "en": "Al-Warith",
+        "bn": "আল-ওয়ারিস'"
+      },
+      "translation": {
+        "en": "The Inheritor",
+        "bn": "চূড়ান্ত উত্তরাধিকারী"
+      },
+      "meaning": {
+        "en": "The One who remains after all creation has passed away.",
+        "bn": "সকল সৃষ্টি বিলুপ্ত হওয়ার পরও যিনি অবশিষ্ট থাকবেন।"
+      }
+    },
+    {
+      "id": "98",
+      "arabic": "ٱلرَّشِيدُ",
+      "transliteration": {
+        "en": "Ar-Rashid",
+        "bn": "আর-রাশীদ"
+      },
+      "translation": {
+        "en": "The Guide to the Right Way",
+        "bn": "সঠিক পথের দিশারী"
+      },
+      "meaning": {
+        "en": "The One who guides with perfect wisdom and directs all affairs rightly.",
+        "bn": "যিনি পূর্ণ প্রজ্ঞার সঙ্গে সঠিক পথনির্দেশ দেন এবং সকল বিষয় যথাযথভাবে পরিচালনা করেন।"
+      }
+    },
+    {
+      "id": "99",
+      "arabic": "ٱلصَّبُورُ",
+      "transliteration": {
+        "en": "As-Sabur",
+        "bn": "আস-সবূর"
+      },
+      "translation": {
+        "en": "The Most Patient",
+        "bn": "পরম ধৈর্যশীল"
+      },
+      "meaning": {
+        "en": "The One who is not hasty in punishment and gives respite according to His wisdom.",
+        "bn": "যিনি শাস্তি দিতে তাড়াহুড়া করেন না এবং নিজ প্রজ্ঞা অনুযায়ী অবকাশ দেন।"
+      }
+    }
+  ]
+}
