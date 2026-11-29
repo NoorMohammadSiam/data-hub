@@ -11,7 +11,7 @@
     "supported_languages": "en,bn",
     "total_records": "64",
     "created_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "data_format": "JSON",
     "encoding": "UTF-8",
     "license": {
@@ -418,7 +418,7 @@
       "name": "Jhalakathi",
       "bn_name": "ঝালকাঠি",
       "lat": "22.6422689",
-      "long": "22.6422689"
+      "long": "90.2003932"
     },
     {
       "id": "49",
