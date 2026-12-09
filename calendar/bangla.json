@@ -1,24 +1,144 @@
 {
-  "meta": {
-    "calendar": "Bangla Calendar",
+  "metadata": {
+    "id": "bangladesh-bangla-calendar",
+    "name": "Bangla Calendar",
+    "description": "A structured Bangla calendar dataset based on the Bangladesh Revised Calendar system, containing localized month names, monthly information, daily calendar records, and calendar events.",
     "version": "1.0.0",
+    "status": "generated",
     "country": "BD",
-    "timezone": "Asia/Dhaka",
-    "baseMethod": "Bangladesh Revised Calendar",
+    "country_code": "BD",
+    "language": "en",
+    "supported_languages": [
+      "en",
+      "bn"
+    ],
+    "calendar_system": "Bangla Calendar",
+    "base_method": "Bangladesh Revised Calendar",
     "authority": "Bangladesh",
-    "dayBoundary": "midnight",
-    "generatedAt": "2026-12-09",
-    "supportedRange": {
-      "start": "1427-01-01",
-      "end": "1500-12-30"
-    },
-    "gregorianRange": {
-      "start": "2026-04-14",
-      "end": "2029-04-13"
-    },
-    "banglaYearRange": {
+    "day_boundary": "midnight",
+    "timezone": "Asia/Dhaka",
+    "bangla_year_range": {
       "start": 1433,
       "end": 1435
+    },
+    "supported_range": {
+      "bangla_start": "1433-01-01",
+      "bangla_end": "1435-12-30",
+      "gregorian_start": "2026-04-14",
+      "gregorian_end": "2029-04-13"
+    },
+    "total_records": 1096,
+    "total_months": 36,
+    "total_dates": 1096,
+    "created_at": "2026-12-09",
+    "updated_at": "2026-12-09",
+    "data_format": "JSON",
+    "encoding": "UTF-8",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "identifier": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "name": "Bangladesh Revised Bangla Calendar Rules",
+      "url": null,
+      "attribution": "Calendar data generated using the Bangladesh Revised Calendar rules implemented in this dataset."
+    },
+    "maintainer": "Noor Mohammad Siam",
+    "website": "https://noormohammadsiam.com"
+  },
+  "schema": {
+    "metadata": {
+      "type": "object",
+      "description": "Dataset metadata and provenance."
+    },
+    "schema": {
+      "type": "object",
+      "description": "Dataset schema information."
+    },
+    "monthNames": {
+      "type": "object",
+      "description": "Localized English and Bengali names of the twelve Bangla months, indexed by two-digit month ID.",
+      "fields": {
+        "01": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "02": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "03": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "04": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "05": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "06": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "07": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "08": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "09": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "10": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "11": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        },
+        "12": {
+          "en": "English month name",
+          "bn": "Bengali month name"
+        }
+      }
+    },
+    "months": {
+      "type": "object",
+      "description": "Bangla month records indexed by YYYY-MM.",
+      "fields": {
+        "year": "integer",
+        "month": "integer (month ID: 1-12)",
+        "startDate": "string (YYYY-MM-DD)",
+        "days": "integer",
+        "status": "string"
+      }
+    },
+    "dates": {
+      "type": "object",
+      "description": "Daily Bangla calendar records indexed by Gregorian date.",
+      "fields": {
+        "bangla": "string (YYYY-MM-DD)",
+        "year": "integer",
+        "month": "integer (month ID: 1-12)",
+        "day": "integer",
+        "status": "string"
+      }
+    },
+    "events": {
+      "type": "object",
+      "description": "Bangla calendar events indexed by Bangla date."
+    },
+    "adjustments": {
+      "type": "array",
+      "description": "Manual calendar adjustments."
     }
   },
   "monthNames": {

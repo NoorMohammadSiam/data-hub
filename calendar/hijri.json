@@ -1,18 +1,98 @@
 {
-  "meta": {
-    "calendar": "Hijri Calendar",
+  "metadata": {
+    "id": "hijri-calendar-umm-al-qura",
+    "name": "Hijri Calendar - Umm al-Qura",
+    "description": "A Hijri calendar dataset based on the Umm al-Qura calendar system.",
     "version": "1.0.0",
-    "country": "BD",
-    "timezone": "Asia/Dhaka",
-    "baseMethod": "Umm al-Qura",
+    "status": "generated",
+    "country": "Bangladesh",
+    "country_code": "BD",
+    "language": "en",
+    "supported_languages": [
+      "en",
+      "bn",
+      "ar"
+    ],
+    "calendar_system": "Islamic Hijri Calendar",
+    "base_method": "Umm al-Qura",
     "authority": "Umm al-Qura Calendar",
-    "dayBoundary": "maghrib",
-    "generatedAt": "2026-12-09",
-    "supportedRange": {
-      "start": "1448-01-01",
-      "end": "1450-12-29",
-      "gregorianStart": "2026-06-16",
-      "gregorianEnd": "2029-05-13"
+    "day_boundary": "maghrib",
+    "timezone": "Asia/Dhaka",
+    "hijri_year_range": {
+      "start": 1448,
+      "end": 1450
+    },
+    "supported_range": {
+      "hijri_start": "1448-01-01",
+      "hijri_end": "1450-12-29",
+      "gregorian_start": "2026-06-16",
+      "gregorian_end": "2029-05-13"
+    },
+    "total_records": 1063,
+    "total_months": 36,
+    "total_dates": 1063,
+    "created_at": "2026-12-09",
+    "updated_at": "2026-12-09",
+    "data_format": "JSON",
+    "encoding": "UTF-8",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "identifier": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "name": "hijridate Python package",
+      "url": "https://pypi.org/project/hijridate/",
+      "attribution": "Umm al-Qura calendar conversion data provided through hijridate."
+    },
+    "maintainer": "Noor Mohammad Siam",
+    "website": "https://noormohammadsiam.com"
+  },
+  "schema": {
+    "metadata": {
+      "type": "object",
+      "description": "Dataset metadata and provenance."
+    },
+    "schema": {
+      "type": "object",
+      "description": "Dataset schema information."
+    },
+    "monthNames": {
+      "type": "object",
+      "description": "Localized names of the twelve Hijri months."
+    },
+    "months": {
+      "type": "object",
+      "description": "Hijri month records indexed by YYYY-MM.",
+      "fields": {
+        "year": "integer",
+        "month": "integer",
+        "startDate": "string (YYYY-MM-DD)",
+        "days": "integer",
+        "source": "string",
+        "status": "string",
+        "adjustment": "integer"
+      }
+    },
+    "dates": {
+      "type": "object",
+      "description": "Daily Hijri records indexed by Gregorian date.",
+      "fields": {
+        "hijri": "string (YYYY-MM-DD)",
+        "year": "integer",
+        "month": "integer",
+        "day": "integer",
+        "status": "string",
+        "afterMaghrib": "object (present only when day_boundary is maghrib)"
+      }
+    },
+    "events": {
+      "type": "object",
+      "description": "Hijri calendar events."
+    },
+    "adjustments": {
+      "type": "array",
+      "description": "Manual calendar adjustments."
     }
   },
   "monthNames": {
